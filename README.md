@@ -1,5 +1,3 @@
-
-
 # 🎙️ Voice Emotion Detector
 
 Voice Emotion Detector is a Python app that records 10 seconds of your voice, detects emotions like happy, sad, angry, or neutral using a HuggingFace model, displays a probability chart, speaks the top emotion aloud, and saves recordings. Useful for analyzing customer calls, meetings, or personal mood, and even in recording/filming.  
@@ -93,5 +91,16 @@ This allows you to collect data for future training or analysis.
 - **Multi-language support** to recognize emotions in various languages.  
 - **Integration with chatbots or virtual assistants** for responsive AI interaction.  
 - **Emotion trend tracking** over time for personal or organizational analytics.  
-- **Improved model accuracy** using custom fine-tuned datasets.  
+- **Improved model accuracy** using custom fine-tuned datasets.
 
+---
+
+## 📜 Proprietary Copyright & Commercial Rights Notice
+
+> [!IMPORTANT]
+> **Copyright © 2026 Imam Ud Doula (imamshadin004@gmail.com). All Rights Reserved.**
+> 
+> **CONFIDENTIAL & PROPRIETARY INTELLECTUAL PROPERTY.**
+> 
+> This software, its architecture, algorithms, and associated assets are the exclusive intellectual property of **Imam Ud Doula**.
+> Unauthorized copying, replication, redistribution, or commercial deployment is strictly prohibited without prior written permission. Contact: `imamshadin004@gmail.com`.
