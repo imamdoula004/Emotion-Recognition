@@ -15,23 +15,6 @@ Voice Emotion Detector is a Python app that records 10 seconds of your voice, de
 
 ---
 
-## 📦 Installation
-
-Clone the repo:
-
-```bash
-git clone https://github.com/YOUR-USERNAME/voice-emotion-detector.git
-cd voice-emotion-detector
-pip install torch torchaudio torchvision sounddevice scipy pyttsx3 matplotlib transformers datasets
-```
-
-## ▶️ Usage
-
-Run the program:
-
-```bash
-python main.py
-```
 
 Steps:
 
